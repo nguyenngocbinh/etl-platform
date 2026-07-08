@@ -1,0 +1,8 @@
+"""execution/engine.py module."""
+
+class Engine:
+    """Engine component."""
+
+    def execute(self) -> None:
+        """Execute primary behavior for this component."""
+        return None
